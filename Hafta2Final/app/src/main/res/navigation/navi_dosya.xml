@@ -37,5 +37,8 @@
         <action
             android:id="@+id/action_thirdFragment_to_firstFragment"
             app:destination="@id/firstFragment" />
+        <argument
+            android:name="musteriler"
+            app:argType="com.example.hafta_1_final.Müsteriler" />
     </fragment>
 </navigation>

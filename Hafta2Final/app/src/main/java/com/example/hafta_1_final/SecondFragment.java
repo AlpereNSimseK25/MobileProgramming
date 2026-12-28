@@ -34,6 +34,18 @@ public class SecondFragment extends Fragment {
             bnd2.textView222.setText("veri gelmedi");
         }
 
+        bnd2.button221.setOnClickListener(view ->{
+
+            // müsteriler sınıfından nesne türetme
+            Müsteriler yeniMüsteri = new Müsteriler("Alp",25);
+
+            // safe args ile nesneyi aksiyona ekle ve gönder
+            com.example.hafta_1_final.SecondFragmentDirections.ActionSecondFragmentToThirdFragment action =
+                    SecondFragmentDirections.actionSecondFragmentToThirdFragment(yeniMüsteri);
+
+            Navigation.findNavController(view).navigate(action);
+        });
+
         return bnd2.getRoot();
     }
 }
