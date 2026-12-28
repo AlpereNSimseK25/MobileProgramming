@@ -22,6 +22,12 @@
         <action
             android:id="@+id/action_secondFragment_to_thirdFragment"
             app:destination="@id/thirdFragment" />
+        <argument
+            android:name="Isim"
+            app:argType="string" />
+        <argument
+            android:name="yas"
+            app:argType="integer" />
     </fragment>
     <fragment
         android:id="@+id/thirdFragment"

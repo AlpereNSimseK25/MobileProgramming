@@ -13,14 +13,27 @@ import com.example.hafta_1_final.databinding.FragmentSecondBinding;
 
 public class SecondFragment extends Fragment {
 
-    private FragmentSecondBinding bnd;
+    private FragmentSecondBinding bnd2;
 
     public View onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
 
-        bnd = FragmentSecondBinding.inflate(inflater, container, false);
-        bnd.button22.setOnClickListener(view ->{
+        bnd2 = FragmentSecondBinding.inflate(inflater, container, false);
+        bnd2.button22.setOnClickListener(view ->{
             Navigation.findNavController(view).navigate(R.id.action_secondFragment_to_thirdFragment);
         });
-        return bnd.getRoot();
+        // gelen argümanları safe args ile al
+        if(getArguments() != null){
+            SecondFragmentArgs bundle = SecondFragmentArgs.fromBundle(getArguments());
+
+            String gelenIsim = bundle.getIsim();
+            int gelenYas = bundle.getYas();
+
+            bnd2.textView222.setText("İsim: " + gelenIsim + "\nYaş: " + gelenYas);
+        }
+        else{
+            bnd2.textView222.setText("veri gelmedi");
+        }
+
+        return bnd2.getRoot();
     }
 }

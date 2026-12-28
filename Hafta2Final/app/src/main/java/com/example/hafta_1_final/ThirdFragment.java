@@ -13,14 +13,14 @@ import com.example.hafta_1_final.databinding.FragmentThirdBinding;
 
 public class ThirdFragment extends Fragment {
 
-    private FragmentThirdBinding bnd;
+    private FragmentThirdBinding bnd3;
 
     public View onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
 
-        bnd = FragmentThirdBinding.inflate(inflater, container, false);
-        bnd.button33.setOnClickListener(view ->{
+        bnd3 = FragmentThirdBinding.inflate(inflater, container, false);
+        bnd3.button33.setOnClickListener(view ->{
             Navigation.findNavController(view).navigate(R.id.action_thirdFragment_to_firstFragment);
         });
-        return bnd.getRoot();
+        return bnd3.getRoot();
     }
 }

@@ -22,6 +22,18 @@ public class FirstFragment extends Fragment {
             Navigation.findNavController(view).navigate(R.id.action_firstFragment_to_secondFragment);
         });
 
+        bnd.button111.setOnClickListener(view -> {
+            // gönderilecek veriler girilir
+            String Isim = "Alperen";
+            int yas = 20;
+
+            // first fragmentten second fragment e göndereceğmiz veriler
+            com.example.hafta_1_final.FirstFragmentDirections.ActionFirstFragmentToSecondFragment action =
+                    FirstFragmentDirections.actionFirstFragmentToSecondFragment(Isim, yas);
+
+            // second fragment e geçiş yapar
+            Navigation.findNavController(view).navigate(action);
+    });
         return bnd.getRoot();
     }
 }
