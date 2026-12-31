@@ -1,5 +1,6 @@
 package com.example.hafta3final;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.SeekBar;
@@ -54,6 +55,11 @@ public class MainActivity5 extends AppCompatActivity {
 
             float puan = bnd5.ratingBar.getRating();
             Snackbar.make(bnd5.getRoot(), "Verilen puan: " + puan, Snackbar.LENGTH_LONG).show();
+        });
+
+        bnd5.button3.setOnClickListener(view -> {
+            Intent intent = new Intent(MainActivity5.this, MainActivity6.class);
+            startActivity(intent);
         });
 
 
