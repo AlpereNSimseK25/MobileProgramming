@@ -1,5 +1,6 @@
 package com.example.hafta3final;
 
+import android.content.Intent;
 import android.net.Uri;
 import android.os.Bundle;
 
@@ -28,6 +29,11 @@ public class MainActivity6 extends AppCompatActivity {
 
         bnd6.button.setOnClickListener(view ->{
             bnd6.videoView.start();
+        });
+
+        bnd6.button2.setOnClickListener(view -> {
+            Intent intent = new Intent(MainActivity6.this, MainActivity7.class);
+            startActivity(intent);
         });
 
     }
