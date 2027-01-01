@@ -1,5 +1,6 @@
 package com.example.hafta3final;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.AdapterView;
@@ -53,6 +54,9 @@ public class MainActivity7 extends AppCompatActivity {
 
             }
         });
+
+        Intent intent = new Intent(MainActivity7.this, MainActivity8.class);
+        startActivity(intent);
 
 
     }
