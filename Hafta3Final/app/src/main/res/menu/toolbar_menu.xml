@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/i1"
+        android:title="1. Plain Text"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/i2"
+        android:title="2. Snack Bar"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/i3"
+        android:title="3. Toggle ve Switch Buton"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/i4"
+        android:title="4. Radio Buton ve Check Box"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/i5"
+        android:title="5. Progress Bar, Seek Bar, Rating Bar"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/i6"
+        android:title="6. İmage View ve Video View"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/i7"
+        android:title="7. List view, Grid view, Spinner"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/i8"
+        android:title="8. PopUp Menü"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/i9"
+        android:title="9. Alert Dialog"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/i10"
+        android:title="10. Snack Bar Uygulama"
+        app:showAsAction="never" />
+</menu>
