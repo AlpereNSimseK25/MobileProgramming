@@ -52,11 +52,11 @@ public class MainActivity extends AppCompatActivity {
             return true;
         }
         else if (id == R.id.i2) {
-            startActivity(new android.content.Intent(this, MainActivity4.class));
+            startActivity(new android.content.Intent(this, MainActivity2.class));
             return true;
         }
         else if (id == R.id.i3) {
-            startActivity(new android.content.Intent(this, MainActivity4.class));
+            startActivity(new android.content.Intent(this, MainActivity3.class));
             return true;
         }
         else if (id == R.id.i4) {
@@ -76,15 +76,15 @@ public class MainActivity extends AppCompatActivity {
             return true;
         }
         else if (id == R.id.i8) {
-            startActivity(new android.content.Intent(this, MainActivity7.class));
+            startActivity(new android.content.Intent(this, MainActivity8.class));
             return true;
         }
         else if (id == R.id.i9) {
-            startActivity(new android.content.Intent(this, MainActivity7.class));
+            startActivity(new android.content.Intent(this, MainActivity9.class));
             return true;
         }
         else if (id == R.id.i10) {
-            startActivity(new android.content.Intent(this, MainActivity7.class));
+            startActivity(new android.content.Intent(this, MainActivity10.class));
             return true;
         }
         return super.onOptionsItemSelected(item);
