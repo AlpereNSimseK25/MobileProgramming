@@ -1,5 +1,6 @@
 package com.example.hafta3final;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.widget.PopupMenu;
 
@@ -45,6 +46,10 @@ public class MainActivity8 extends AppCompatActivity {
                 return false;
             });
             popup.show();
+        });
+        bnd8.button6.setOnClickListener(view -> {
+            Intent intent = new Intent(MainActivity8.this, MainActivity9.class);
+            startActivity(intent);
         });
     }
 }
