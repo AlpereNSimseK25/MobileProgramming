@@ -26,7 +26,7 @@ public class MainActivity extends AppCompatActivity {
             String giris = bnd.etAdSoyad.getText().toString().trim();
 
             if (giris.isEmpty()){
-                bnd.textInputLayout.setError("Bu alanı boş bırakamazsınız");
+                bnd.textInputLayout.setError("Bu alanı boş bırakamazsınız !!!");
             }
             else {
                 bnd.textInputLayout.setError(null);
